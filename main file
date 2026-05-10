@@ -1,0 +1,293 @@
+```
+<div class="stats-grid">
+  <div class="stat-card reveal delay-100">
+    <div class="stat-icon text-blue"><i class="ri-brain-line"></i></div>
+    <div class="stat-num bebas text-blue stat-counter" data-val="360">0</div>
+    <span class="stat-unit space-mono">mg PER 100ML</span>
+    <h3 class="stat-name rajdhani">TAURINE</h3>
+    <p class="stat-desc">Amino acid that fuels your muscles and sharpens your mind</p>
+  </div>
+  <div class="stat-card reveal delay-200">
+    <div class="stat-icon text-red"><i class="ri-flashlight-fill"></i></div>
+    <div class="stat-num bebas text-red stat-counter" data-val="30">0</div>
+    <span class="stat-unit space-mono">mg PER 100ML</span>
+    <h3 class="stat-name rajdhani">CAFFEINE</h3>
+    <p class="stat-desc">Pure focus. Zero crash. Natural alertness on demand.</p>
+  </div>
+  <div class="stat-card reveal delay-300">
+    <div class="stat-icon text-amber"><i class="ri-hexagon-line"></i></div>
+    <div class="stat-num bebas text-amber stat-counter" data-val="5" data-suffix="x">0</div>
+    <span class="stat-unit space-mono">B-VITAMIN COMPLEX</span>
+    <h3 class="stat-name rajdhani">B2 · B6 · B12 · NIACIN · B5</h3>
+    <p class="stat-desc">Energy metabolism at the cellular level. Real fuel.</p>
+  </div>
+  <div class="stat-card reveal delay-100">
+    <div class="stat-icon" style="color: #c952a2;"><i class="ri-drop-fill"></i></div>
+    <div class="stat-num bebas stat-counter" style="color: #c952a2;" data-val="100" data-suffix="%">0</div>
+    <span class="stat-unit space-mono">BOLD FLAVOUR</span>
+    <h3 class="stat-name rajdhani">MIXED BERRY</h3>
+    <p class="stat-desc">Naturally flavoured. Intensely refreshing. India's new favourite.</p>
+  </div>
+</div>
+
+```
+
+```
+<div class="moments-grid">
+  <div class="moment-card reveal delay-100">
+    <span class="moment-eyebrow space-mono text-red">5:00 AM</span>
+    <h3 class="moment-title rajdhani font-bold">Pre-Workout Power</h3>
+    <p class="moment-desc">When the alarm goes off before the world wakes up, Campa Energy is your first rep.</p>
+    <span class="moment-badge">GYM · SPORTS</span>
+  </div>
+  <div class="moment-card reveal delay-200">
+    <span class="moment-eyebrow space-mono text-amber">11:00 PM</span>
+    <h3 class="moment-title rajdhani font-bold">Deadline Mode</h3>
+    <p class="moment-desc">Presentation at 9 AM. No sleep. No problem. Taurine + Caffeine = your unfair advantage.</p>
+    <span class="moment-badge">STUDENTS · PROFESSIONALS</span>
+  </div>
+  <div class="moment-card reveal delay-300">
+    <span class="moment-eyebrow space-mono text-blue">RANKED MATCH</span>
+    <h3 class="moment-title rajdhani font-bold">Full Send Gaming</h3>
+    <p class="moment-desc">Every tourney. Every clutch moment. Stay locked, stay sharp, stay in the zone.</p>
+    <span class="moment-badge">GAMING · ESPORTS</span>
+  </div>
+</div>
+
+```
+
+```
+  <div class="mission-stats">
+    <div class="m-stat">
+      <strong>1977</strong>
+      <span>Year Founded</span>
+    </div>
+    <div class="m-stat">
+      <strong>₹30</strong>
+      <span>For Everyone</span>
+    </div>
+    <div class="m-stat">
+      <strong>24x</strong>
+      <span>Pack Value</span>
+    </div>
+  </div>
+  
+  <a href="#" class="mission-link">Our Story →</a>
+</div>
+
+<div class="mission-visual reveal delay-200">
+  <div class="mission-visual-content">
+    <svg viewBox="0 0 24 24"><path d="M13 2L3 14H12L11 22L21 10H12L13 2Z"/></svg>
+    <h3 class="bebas text-white">RELIANCE BACKED</h3>
+    <span class="badge-atmanirbhar">ATMANIRBHAR BEVERAGE</span>
+  </div>
+</div>
+
+```
+
+```
+<!-- Row 2 Right -->
+<div class="marquee-row reverse">
+  <div class="review-card">
+    <div class="review-header">
+      <div class="avatar">V</div>
+      <div class="reviewer-info">
+        <h4>Vikash</h4><span>@vikash_runs</span>
+      </div>
+    </div>
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+    <p class="review-text">"Finally an Indian energy drink that doesn't taste like medicine"</p>
+  </div>
+  <div class="review-card">
+    <div class="review-header">
+      <div class="avatar">T</div>
+      <div class="reviewer-info">
+        <h4>TechBro</h4><span>@techbro_delhi</span>
+      </div>
+    </div>
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+    <p class="review-text">"Reliance ne sahi kaam kiya yaar"</p>
+  </div>
+  <div class="review-card">
+    <div class="review-header">
+      <div class="avatar">D</div>
+      <div class="reviewer-info">
+        <h4>Dev Arjun</h4><span>@dev_arjun</span>
+      </div>
+    </div>
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+    <p class="review-text">"3 AM coding session ke liye perfect"</p>
+  </div>
+  <div class="review-card">
+    <div class="review-header">
+      <div class="avatar">G</div>
+      <div class="reviewer-info">
+        <h4>Gaurav</h4><span>@gym_gaurav</span>
+      </div>
+    </div>
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+    <p class="review-text">"The buzz is real and the price is unreal 😤"</p>
+  </div>
+  <!-- Duplicate for infinite loop -->
+  <div class="review-card">
+    <div class="review-header">
+      <div class="avatar">V</div>
+      <div class="reviewer-info">
+        <h4>Vikash</h4><span>@vikash_runs</span>
+      </div>
+    </div>
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+    <p class="review-text">"Finally an Indian energy drink that doesn't taste like medicine"</p>
+  </div>
+  <div class="review-card">
+    <div class="review-header">
+      <div class="avatar">T</div>
+      <div class="reviewer-info">
+        <h4>TechBro</h4><span>@techbro_delhi</span>
+      </div>
+    </div>
+    <div class="stars">⭐⭐⭐⭐⭐</div>
+    <p class="review-text">"Reliance ne sahi kaam kiya yaar"</p>
+  </div>
+</div>
+
+```
+
+```
+<div class="urgency-badge reveal delay-100">
+  <span>⚡ 24-Pack — Limited Stock!</span>
+</div>
+
+<div class="pricing-grid">
+  <!-- Try It -->
+  <div class="price-card reveal delay-100">
+    <div class="card-mini-can" style="height: 60px;"></div>
+    <h3 class="p-title bebas">TRY IT FIRST</h3>
+    <div class="p-price">₹90 <span style="font-size: 20px; font-family: 'DM Sans'; color: var(--muted-text)">— 3 CANS</span></div>
+    <ul class="p-features">
+      <li><i class="ri-check-line"></i> Try before bulk</li>
+      <li><i class="ri-check-line"></i> Zero commitment</li>
+      <li><i class="ri-check-line"></i> Store pickup only</li>
+    </ul>
+    <button class="btn btn-outline">TRY NOW</button>
+  </div>
+  
+  <!-- Value Pack (Featured) -->
+  <div class="price-card featured reveal delay-200">
+    <span class="best-value">BEST VALUE</span>
+    <div class="card-mini-can"></div>
+    <h3 class="p-title bebas">24 CANS</h3>
+    <div class="p-price"><strike>₹750</strike>₹720</div>
+    <p style="color: var(--neon-amber); font-weight: bold; margin-bottom: 16px; font-size: 14px;">SAVE ₹30</p>
+    <ul class="p-features">
+      <li><i class="ri-check-line"></i> Bulk savings</li>
+      <li><i class="ri-check-line"></i> Free delivery</li>
+      <li><i class="ri-check-line"></i> Never run out</li>
+    </ul>
+    <button class="btn btn-primary">GET THE PACK</button>
+  </div>
+  
+  <!-- Single Can -->
+  <div class="price-card reveal delay-300">
+    <div class="card-mini-can" style="height: 80px;"></div>
+    <h3 class="p-title bebas">1 CAN</h3>
+    <div class="p-price">₹30</div>
+    <ul class="p-features">
+      <li><i class="ri-check-line"></i> 330ml Can</li>
+      <li><i class="ri-check-line"></i> Mixed Berry</li>
+      <li><i class="ri-check-line"></i> Instant boost</li>
+    </ul>
+    <button class="btn btn-primary">ORDER NOW</button>
+  </div>
+</div>
+
+<div class="trust-badges-row reveal delay-100">
+  <div class="trust-badge"><i class="ri-lock-fill"></i> Secure Checkout</div>
+  <div class="trust-badge"><i class="ri-truck-fill"></i> Fast Delivery</div>
+  <div class="trust-badge"><i class="ri-arrow-go-back-fill"></i> Easy Returns</div>
+  <div class="trust-badge"><i class="ri-customer-service-2-fill"></i> 24/7 Support</div>
+</div>
+
+<div class="store-finder reveal delay-200">
+  <p class="rajdhani font-bold">Or find a store near you:</p>
+  <div class="search-box">
+    <input type="text" placeholder="Enter your city or PIN code">
+    <button class="btn btn-primary">FIND →</button>
+  </div>
+  <span class="store-meta">Available at JioMart, D-Mart, local retailers, Kirana stores</span>
+</div>
+
+<!-- FAQ Accordion -->
+<div class="faq-section reveal delay-300">
+  <h3 class="faq-title bebas">FREQUENTLY ASKED QUESTIONS</h3>
+  
+  <div class="faq-item">
+    <div class="faq-q">Is Campa Energy safe? <i class="ri-add-line faq-icon"></i></div>
+    <div class="faq-a"><div class="faq-a-inner">Yes — at recommended consumption (1-2 cans/day). Not recommended for children, pregnant or lactating women, or persons sensitive to caffeine.</div></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">How is it different from Red Bull? <i class="ri-add-line faq-icon"></i></div>
+    <div class="faq-a"><div class="faq-a-inner">Indian-made, ₹30 vs ₹150, same energising formula. You do the math.</div></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">Where can I buy it? <i class="ri-add-line faq-icon"></i></div>
+    <div class="faq-a"><div class="faq-a-inner">JioMart, D-Mart, local kirana stores, and online. Use the store finder above to locate stock near you.</div></div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q">What does Mixed Berry taste like? <i class="ri-add-line faq-icon"></i></div>
+    <div class="faq-a"><div class="faq-a-inner">Bold, slightly tart, refreshingly sweet. Think of the best berry punch you've had, electrified.</div></div>
+  </div>
+</div>
+
+```
+
+```
+<div class="social-row">
+  <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+  <a href="#" aria-label="YouTube"><i class="ri-youtube-fill"></i></a>
+  <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+  <a href="#" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
+</div>
+
+```
+
+```
+  <div class="f-col">
+    <h4 class="f-col-title">PRODUCT</h4>
+    <ul class="f-links">
+      <li><a href="#buy">Mixed Berry Can</a></li>
+      <li><a href="#buy">24-Pack Value</a></li>
+      <li><a href="#buy">FAQ</a></li>
+      <li><a href="#stats">Ingredients</a></li>
+    </ul>
+  </div>
+  
+  <div class="f-col">
+    <h4 class="f-col-title">COMPANY</h4>
+    <ul class="f-links">
+      <li><a href="#mission">Our Story</a></li>
+      <li><a href="#">Careers</a></li>
+      <li><a href="#">Press</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+  
+  <div class="f-col">
+    <h4 class="f-col-title">LEGAL</h4>
+    <ul class="f-links">
+      <li><a href="#">Terms of Service</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Refund Policy</a></li>
+    </ul>
+    <div class="legal-warning">
+      ⚠️ Not recommended for under 18, pregnant women, or caffeine-sensitive individuals.
+    </div>
+  </div>
+</div>
+
+<div class="footer-bottom">
+  <p>© 2025 Campa Beverages Pvt. Ltd. All rights reserved. | Reliance Consumer Products Ltd.</p>
+  <p>Made with pride in India 🇮🇳</p>
+</div>
+
+```
